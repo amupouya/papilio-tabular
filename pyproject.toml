@@ -1,0 +1,66 @@
+[build-system]
+requires = ["hatchling>=1.32,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "papilio-tabular"
+version = "0.1.0"
+description = "Typed Excel, CSV, TSV, and JSON Lines files for Python"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/amupouya/papilio-tabular"
+Documentation = "https://github.com/amupouya/papilio-tabular/tree/main/docs"
+Issues = "https://github.com/amupouya/papilio-tabular/issues"
+Releases = "https://github.com/amupouya/papilio-tabular/releases"
+
+[project.optional-dependencies]
+all = ["papilio-tabular[delimited,dishka,excel,jsonl]"]
+delimited = ["pydantic>=2.11,<3", "aiocsv>=1.4.1,<2", "anyio>=4.16,<5"]
+dishka = ["dishka>=1.8,<2"]
+excel = ["openpyxl>=3.1.5,<4", "pydantic>=2.11,<3", "XlsxWriter>=3.2,<4"]
+jsonl = ["pydantic>=2.11,<3", "anyio>=4.16,<5"]
+
+[dependency-groups]
+test = ["pytest>=9,<10"]
+build = ["build>=1.2,<2", "twine>=6,<8"]
+dev = [
+    { include-group = "test" },
+    { include-group = "build" },
+    "pyright>=1.1.390,<2",
+    "ruff>=0.15,<1",
+    "types-openpyxl>=3.1.5,<4",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["papilio_tabular"]
+
+[tool.hatch.build.targets.sdist]
+only-include = ["assets", "docs", "tests", "scripts", "papilio_tabular", "pyproject.toml", "LICENSE", "CHANGELOG.md", "CONTRIBUTING.md", "README.md", "README.fa.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--import-mode=importlib"
+
+[tool.ruff]
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+
+[tool.pyright]
+include = ["papilio_tabular", "tests"]
+pythonVersion = "3.11"
+typeCheckingMode = "strict"
