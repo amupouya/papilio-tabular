@@ -4,14 +4,21 @@
     <img src="https://raw.githubusercontent.com/amupouya/papilio-tabular/main/assets/logo-light.webp" width="540" alt="Papilio Tabular">
   </picture>
   <h1>Papilio Tabular</h1>
-  <p>Typed Excel, CSV, TSV, and JSON Lines files for Python.</p>
+  <p>Typed Excel, CSV, TSV, and JSON Lines I/O for modular Python applications.</p>
   <p>
+    <a href="https://github.com/amupouya/papilio-tabular/blob/main/CHANGELOG.md"><img alt="Repository version 0.1.0" src="https://img.shields.io/badge/version-0.1.0-2051DF"></a>
     <a href="https://pypi.org/project/papilio-tabular/"><img alt="Published version on PyPI" src="https://img.shields.io/pypi/v/papilio-tabular?color=2051DF"></a>
-    <a href="https://github.com/amupouya/papilio-tabular/actions/workflows/ci.yml"><img alt="CI on main" src="https://github.com/amupouya/papilio-tabular/actions/workflows/ci.yml/badge.svg?branch=main&amp;event=push"></a>
-    <a href="https://github.com/amupouya/papilio-tabular/blob/main/docs/README.md"><img alt="Python 3.11–3.14" src="https://img.shields.io/badge/Python-3.11%E2%80%933.14-3776AB?logo=python&amp;logoColor=white"></a>
-    <a href="https://github.com/amupouya/papilio-tabular/blob/main/LICENSE"><img alt="MIT" src="https://img.shields.io/badge/license-MIT-7C3AED"></a>
+    <a href="https://github.com/amupouya/papilio-tabular/actions/workflows/ci.yml"><img alt="CI status on main" src="https://github.com/amupouya/papilio-tabular/actions/workflows/ci.yml/badge.svg?branch=main&amp;event=push"></a>
+    <a href="https://t.me/papilio_framework"><img alt="Papilio Telegram channel" src="https://img.shields.io/badge/Telegram-Papilio-26A5E4?logo=telegram&amp;logoColor=white"></a>
+    <a href="https://pypi.org/project/papilio-tabular/"><img alt="Python 3.11–3.14" src="https://img.shields.io/badge/Python-3.11%E2%80%933.14-3776AB?logo=python&amp;logoColor=white"></a>
+    <a href="https://github.com/amupouya/papilio-tabular/blob/main/LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-7C3AED"></a>
   </p>
-  <p><a href="https://github.com/amupouya/papilio-tabular/blob/main/docs/README.md">Documentation</a> · <a href="https://github.com/amupouya/papilio-tabular/blob/main/CHANGELOG.md">Changelog</a> · <a href="https://github.com/amupouya/papilio-tabular/blob/main/README.fa.md">فارسی</a></p>
+  <p>
+    <a href="https://github.com/amupouya/papilio-tabular/blob/main/docs/README.md">Documentation</a> ·
+    <a href="https://github.com/amupouya/papilio-tabular/releases">Releases</a> ·
+    <a href="https://github.com/amupouya/papilio-tabular/blob/main/CHANGELOG.md">Changelog</a> ·
+    <a href="https://github.com/amupouya/papilio-tabular/blob/main/README.fa.md">فارسی</a>
+  </p>
 </div>
 
 Read and write typed records using the format you already have. Pick the
